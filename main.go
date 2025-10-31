@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"github.com/joho/godotenv"
-	"github.com/putteror/mqtt-services/mqtt"
-	"github.com/putteror/mqtt-services/mqtt/handler"
+	"github.com/putteror/mqtt-service/mqtt"
+	"github.com/putteror/mqtt-service/mqtt/handler"
 )
 
 type SensorData struct {

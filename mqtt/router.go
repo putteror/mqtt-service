@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	mqttPaho "github.com/eclipse/paho.mqtt.golang"
-	"github.com/putteror/mqtt-services/mqtt/handler"
+	"github.com/putteror/mqtt-service/mqtt/handler"
 ) // สมมติว่าใช้ Paho
 
 type MQTTRouter struct {

@@ -1,4 +1,4 @@
-module github.com/putteror/mqtt-services
+module github.com/putteror/mqtt-service
 
 go 1.24.4
 
